@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab07.GUI", "Lab07_01\Lab07.GUI.csproj", "{F5BE41AD-E171-4322-B19D-8E740293054E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab07.BUS", "Lab07.BUS\Lab07.BUS.csproj", "{6BF4DCDE-70DD-4E02-A55D-97E031C824FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab07.DAL", "Lab07.DAL\Lab07.DAL.csproj", "{5AA1D67F-4A0E-41F5-80B6-7B2249D7AF81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5BE41AD-E171-4322-B19D-8E740293054E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5BE41AD-E171-4322-B19D-8E740293054E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5BE41AD-E171-4322-B19D-8E740293054E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5BE41AD-E171-4322-B19D-8E740293054E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BF4DCDE-70DD-4E02-A55D-97E031C824FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BF4DCDE-70DD-4E02-A55D-97E031C824FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BF4DCDE-70DD-4E02-A55D-97E031C824FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BF4DCDE-70DD-4E02-A55D-97E031C824FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AA1D67F-4A0E-41F5-80B6-7B2249D7AF81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AA1D67F-4A0E-41F5-80B6-7B2249D7AF81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AA1D67F-4A0E-41F5-80B6-7B2249D7AF81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AA1D67F-4A0E-41F5-80B6-7B2249D7AF81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45489306-6338-442A-A331-CED8BE1821C9}
+	EndGlobalSection
+EndGlobal
